@@ -12,7 +12,7 @@
   <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
   <header class="topbar">
     <a class="brand" href="#" aria-label="Физика вне расписания — главная"><span class="brand-mark">Φ</span><span><b>ФИЗИКА</b><small>ВНЕ РАСПИСАНИЯ</small></span></a>
-    <div class="top-meta"><span class="live-dot"></span> КОЛЛЕКЦИЯ ДЛЯ ПРЕПОДАВАТЕЛЯ <span class="version">v1.0</span></div>
+    <div class="top-tools"><div class="role-switch" role="group" aria-label="Режим приложения"><button class="role-btn active" data-role="teacher">Преподаватель</button><button class="role-btn" data-role="student">Студент</button></div><span class="version">v1.1</span></div>
   </header>
   <main>
     <section class="hero">
@@ -30,8 +30,8 @@
       </div>
     </section>
     <section class="catalog" id="catalog">
-      <div class="section-heading"><div><span class="section-kicker">БИБЛИОТЕКА</span><h2>Выбери формат открытия</h2></div><span class="result-count" id="resultCount">20 материалов</span></div>
-      <div class="filters"><div class="filter-scroll" id="categoryFilters"><button class="chip selected" data-category="all">Все задания</button><button class="chip" data-category="medical-detective">Медицинские детективы</button><button class="chip" data-category="myths">Мифы и парадоксы</button><button class="chip" data-category="creative">Творчество</button><button class="chip" data-category="team-game">Командные игры</button><button class="chip" data-category="medical-case">Медицинские кейсы</button><button class="chip" data-category="medical-debate">Дебаты</button><button class="chip" data-category="everyday-physics">Физика вокруг нас</button></div></div>
+      <div class="section-heading"><div><span class="section-kicker">БИБЛИОТЕКА</span><h2 id="catalogHeading">Выбери формат открытия</h2><p class="role-hint" id="roleHint">Управляй занятиями, сохраняй избранное и открывай методические ответы.</p></div><span class="result-count" id="resultCount">20 материалов</span></div>
+      <div class="catalog-tools"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Найти задание, тему или тег…" autocomplete="off"></label><button class="chip" id="favoritesOnly" aria-pressed="false">☆ Избранное</button><button class="chip" id="historyOnly" aria-pressed="false">◷ Проведённые</button></div><div class="filters"><div class="filter-scroll" id="categoryFilters"><button class="chip selected" data-category="all">Все задания</button><button class="chip" data-category="medical-detective">Медицинские детективы</button><button class="chip" data-category="myths">Мифы и парадоксы</button><button class="chip" data-category="creative">Творчество</button><button class="chip" data-category="team-game">Командные игры</button><button class="chip" data-category="medical-case">Медицинские кейсы</button><button class="chip" data-category="medical-debate">Дебаты</button><button class="chip" data-category="everyday-physics">Физика вокруг нас</button></div></div>
       <div class="task-grid" id="taskGrid"><div class="loading">Загружаем коллекцию…</div></div>
     </section>
     <section class="session" id="session" hidden>
