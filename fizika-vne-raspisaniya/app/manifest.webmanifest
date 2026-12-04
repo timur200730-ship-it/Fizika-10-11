@@ -1,0 +1,19 @@
+{
+  "name": "Физика вне расписания",
+  "short_name": "Физика вне",
+  "description": "Интерактивные короткие занятия по физике и медицине",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1420",
+  "theme_color": "#101b2a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
