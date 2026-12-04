@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101b2a">
+  <meta name="description" content="Короткие интеллектуальные занятия по физике для студентов медицинского колледжа.">
+  <title>Физика вне расписания</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Физика вне расписания — главная"><span class="brand-mark">Φ</span><span><b>ФИЗИКА</b><small>ВНЕ РАСПИСАНИЯ</small></span></a>
+    <div class="top-meta"><span class="live-dot"></span> КОЛЛЕКЦИЯ ДЛЯ ПРЕПОДАВАТЕЛЯ <span class="version">v1.0</span></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span>НАУКА</span><i></i><span>МЕДИЦИНА</span><i></i><span>МЫШЛЕНИЕ</span></div>
+      <h1>15 минут.<br><em>И физика</em> оживает.</h1>
+      <p class="lead">Короткие расследования, интеллектуальные игры и неожиданные задачи, которые связывают физику с будущей профессией медика.</p>
+      <div class="hero-actions"><button class="btn btn-primary" id="randomBtn">✦ Выдать случайное задание</button><a class="text-link" href="#catalog">Открыть библиотеку <span>↘</span></a></div>
+      <div class="hero-stats"><div><b id="totalCount">20</b><span>заданий в коллекции</span></div><div><b>10–20</b><span>минут на занятие</span></div><div><b>0</b><span>спецоборудования</span></div></div>
+      <div class="orbital" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="core">Φ</div><span class="atom-label">PHYSICS × MEDICINE</span></div>
+    </section>
+    <section class="control-panel">
+      <div><span class="section-kicker">БЫСТРЫЙ СТАРТ</span><h2>Сколько у нас времени?</h2></div>
+      <div class="duration-options" role="group" aria-label="Длительность задания">
+        <button class="duration active" data-duration="all">Любое</button><button class="duration" data-duration="10">10 минут</button><button class="duration" data-duration="15">15 минут</button><button class="duration" data-duration="20">20 минут</button>
+      </div>
+    </section>
+    <section class="catalog" id="catalog">
+      <div class="section-heading"><div><span class="section-kicker">БИБЛИОТЕКА</span><h2>Выбери формат открытия</h2></div><span class="result-count" id="resultCount">20 материалов</span></div>
+      <div class="filters"><div class="filter-scroll" id="categoryFilters"><button class="chip selected" data-category="all">Все задания</button><button class="chip" data-category="medical-detective">Медицинские детективы</button><button class="chip" data-category="myths">Мифы и парадоксы</button><button class="chip" data-category="creative">Творчество</button><button class="chip" data-category="team-game">Командные игры</button><button class="chip" data-category="medical-case">Медицинские кейсы</button><button class="chip" data-category="medical-debate">Дебаты</button><button class="chip" data-category="everyday-physics">Физика вокруг нас</button></div></div>
+      <div class="task-grid" id="taskGrid"><div class="loading">Загружаем коллекцию…</div></div>
+    </section>
+    <section class="session" id="session" hidden>
+      <div class="session-head"><span class="section-kicker">КАРТОЧКА ЗАНЯТИЯ</span><button class="close-btn" id="closeSession">✕ Закрыть</button></div>
+      <div id="sessionContent"></div>
+    </section>
+    <footer><div class="footer-brand"><span class="brand-mark">Φ</span><b>ФИЗИКА ВНЕ РАСПИСАНИЯ</b></div><p>Автор и преподаватель — Хайретдинов Тимур Азатович</p><span class="footer-note">УЧИСЬ ЗАМЕЧАТЬ ФИЗИКУ ВОКРУГ СЕБЯ</span></footer>
+  </main>
+  <script src="./app.js"></script>
+</body></html>
